@@ -57,4 +57,6 @@ The tests use synthetic provider responses and run offline. GitHub Actions runs 
 
 This project was built independently of Trading OS, the maintainer's private commercial application. The public-data client runs on its own.
 
+The software and documentation are available under the [MIT License](LICENSE). Copyright (c) 2026 Delattre78.
+
 Data reuse follows each provider's terms. See the [World Bank terms of use](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) and [BIS terms of permitted use](https://data.bis.org/help/legal).
